@@ -1,6 +1,6 @@
 # GrocerSpy
 
-#### 🎥 Video Demo:  https://youtu.be/3QCe6qFqswI
+
 
 ---
 
